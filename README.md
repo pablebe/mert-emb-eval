@@ -1,6 +1,6 @@
 # mert-emb-eval
 
-Embedding-Based Intrusive Evaluation Metrics for Musical Source Separation Using MERT Representations.
+Code for my [DAGA 2026 paper](https://pub.dega-akustik.de/DAGA_2026/files/upload/paper/429.pdf) titled "Embedding-Based Intrusive Evaluation Metrics for Musical Source Separation Using MERT Representations".
 
 This repository contains scripts to evaluate musical source separation (MSS) models using embedding-based metrics (specifically MERT-v1-95M) and correlate these metrics with subjective listener ratings. It supports evaluation on two datasets: a generative SVS dataset ('gensvs') and a MUSDB18-based 'bake-off' dataset.
 
@@ -99,7 +99,18 @@ If running `corr_metrics_and_ratings.py`, you need the listener response CSV. A 
 If you use the datasets or code evaluated in this work, please consider citing the following papers:
 
 ### DAGA 2026 paper
-Reference to DAGA paper will be added soon!
+@inproceedings{bereuter2026daga,
+title = {Embedding-Based intrusive evaluation metrics for musical source separation using {MERT} representations},
+author = {Bereuter, Paul Armin},
+booktitle = {Fortschritte der Akustik -- {DAGA} 2026},
+year = {2026},
+publisher = {German Acoustical Society (DEGA e.V.)},
+address = {Berlin, Germany},
+pages = {943--946},
+isbn = {978-3-939296-24-9},
+url={https://pub.dega-akustik.de/DAGA_2026/files/upload/paper/429.pdf}, 
+doi = { https://doi.org/10.71568/daga2026.429}
+}
 
 ### GenSVS Dataset
 ```bibtex
